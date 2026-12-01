@@ -103,6 +103,15 @@
         "AU",
         "NZ"
       ]
+    },
+    {
+      "name": "South America",
+      "price": 45,
+      "countries": [
+        "BR",
+        "AR",
+        "MX"
+      ]
     }
   ]
 }
