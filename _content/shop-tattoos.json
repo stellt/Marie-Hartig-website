@@ -54,7 +54,7 @@
     {
       "name": "Cockatoo",
       "image": "/assets/images/wall tattoos no bg/cockatoo.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -95,7 +95,7 @@
     {
       "name": "Foxgloves",
       "image": "/assets/images/wall tattoos no bg/foxgloves.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -130,7 +130,7 @@
     {
       "name": "Josefine the Giraffe",
       "image": "/assets/images/wall tattoos no bg/jossefine-the-giraffe.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -203,7 +203,7 @@
     {
       "name": "Gustav the Spider Monkey",
       "image": "/assets/images/wall tattoos no bg/gustav-spider-monkey.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -241,7 +241,7 @@
     {
       "name": "Butterflies",
       "image": "/assets/images/wall tattoos no bg/butterflies.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -263,7 +263,7 @@
     {
       "name": "Green Twins",
       "image": "/assets/images/wall tattoos no bg/green-twins.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -298,7 +298,7 @@
     {
       "name": "Heron",
       "image": "/assets/images/wall tattoos no bg/heron.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -333,7 +333,7 @@
     {
       "name": "Cactus",
       "image": "/assets/images/wall tattoos no bg/cactus.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -368,7 +368,7 @@
     {
       "name": "Impala",
       "image": "/assets/images/wall tattoos no bg/impala.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -404,7 +404,7 @@
       "mirror_available": true,
       "name": "Happy Matteo",
       "image": "/assets/images/wall tattoos rooms/hartig_marie_happy-matteo.jpg",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -433,7 +433,7 @@
     {
       "name": "Hornbill",
       "image": "/assets/images/wall tattoos no bg/hornbill.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -471,7 +471,7 @@
     {
       "name": "Jungle Plant 2",
       "image": "/assets/images/wall tattoos no bg/jungle-plant-2.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -503,7 +503,7 @@
     {
       "name": "Lamb",
       "image": "/assets/images/wall tattoos no bg/lamb.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -541,7 +541,7 @@
     {
       "name": "Red Parrot",
       "image": "/assets/images/wall tattoos no bg/red-parrot.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -579,7 +579,7 @@
     {
       "name": "Jungle Plant 2b",
       "image": "/assets/images/wall tattoos no bg/jungle-plant-2b.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -608,7 +608,7 @@
     {
       "name": "Lemurs",
       "image": "/assets/images/wall tattoos no bg/lemurs.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -640,7 +640,7 @@
     {
       "name": "Mr & Mrs Feather",
       "image": "/assets/images/wall tattoos no bg/mr-mrs-feather.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -675,7 +675,7 @@
     {
       "name": "Red Plant",
       "image": "/assets/images/wall tattoos no bg/red-plant.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -706,7 +706,7 @@
     {
       "name": "Louis and the Butterfly",
       "image": "/assets/images/wall tattoos no bg/louis-and-the-butterfly.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -744,7 +744,7 @@
     {
       "name": "Monkey Maxi and the Papaya",
       "image": "/assets/images/wall tattoos no bg/monkey-max-and-the-papaya.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -779,7 +779,7 @@
     {
       "name": "Ocelot",
       "image": "/assets/images/wall tattoos no bg/ocelot.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -817,7 +817,7 @@
     {
       "name": "Rubber Plant",
       "image": "/assets/images/wall tattoos no bg/rubber-plant.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -849,7 +849,7 @@
     {
       "name": "Mushrooms",
       "image": "/assets/images/wall tattoos no bg/mushrooms.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -871,7 +871,7 @@
     {
       "name": "Monkey Morris",
       "image": "/assets/images/wall tattoos no bg/monkey-morris.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -906,7 +906,7 @@
     {
       "name": "Monstera Plant",
       "image": "/assets/images/wall tattoos no bg/monstera-plant.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -938,7 +938,7 @@
     {
       "name": "Toucan",
       "image": "/assets/images/wall tattoos no bg/toucan.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -979,7 +979,7 @@
     {
       "name": "Squirrels",
       "image": "/assets/images/wall tattoos no bg/squirrels.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -1007,7 +1007,7 @@
     {
       "name": "Pink Hydrangea",
       "image": "/assets/images/wall tattoos no bg/pink-hydrangea.png",
-      "price": 55,
+      "price": 65,
       "description": [
         {
           "font_family": "default",
@@ -1039,7 +1039,7 @@
     {
       "name": "Mze the Monkey",
       "image": "/assets/images/wall tattoos no bg/mze-monkey.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -1074,7 +1074,7 @@
     {
       "name": "Red Plant 2",
       "image": "/assets/images/wall tattoos no bg/red-plant-2.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
@@ -1106,7 +1106,7 @@
     {
       "name": "Sophie the Hen",
       "image": "/assets/images/wall tattoos no bg/sophie-the-hen.png",
-      "price": 45,
+      "price": 55,
       "description": [
         {
           "font_family": "default",
